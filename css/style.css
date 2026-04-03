@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f0ff;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.grid {
+    margin: 20px 0;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.cell {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    margin: 0 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.cell.empty {
+    background: #eee;
+}
+
+.cell.correct {
+    background: #4caf50;
+    color: white;
+}
+
+.cell.misplaced {
+    background: #ff9800;
+    color: white;
+}
+
+.cell.wrong {
+    background: #bdbdbd;
+    color: white;
+}
+
+.message {
+    margin: 10px 0;
+    padding: 10px;
+    background: #e3f2fd;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+th {
+    background: #f3e5f5;
+}
